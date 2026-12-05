@@ -230,7 +230,7 @@ function validateRecordKeyEntry(
         parent: ctx.arg,
     })
     const [keyErr] = keyResult as Result<unknown, ValidationErrors>
-    if (keyErr) ctx.errors.push(...(Array.from(keyErr.errors) as ValidationError<any, any>[]))
+    if (keyErr) ctx.errors.push(...Array.from(keyErr.errors))
 
     const valueResult = validate(
         (ctx.arg as Record<PropertyKey, unknown>)[k],
@@ -241,5 +241,5 @@ function validateRecordKeyEntry(
         }
     )
     const [valueErr] = valueResult as Result<unknown, ValidationErrors>
-    if (valueErr) ctx.errors.push(...(Array.from(valueErr.errors) as ValidationError<any, any>[]))
+    if (valueErr) ctx.errors.push(...Array.from(valueErr.errors))
 }
