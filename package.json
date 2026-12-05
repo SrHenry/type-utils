@@ -71,7 +71,7 @@
         "@types/node": "^26.2.0",
         "@vitest/coverage-v8": "^4.1.8",
         "typescript": "^7.0.2",
-        "vitest": "^4.1.8",
+        "vitest": "^5.1.2",
         "madge": "^8.0.0",
         "prettier": "^3.9.5",
         "run-script-os": "^1.1.6",
