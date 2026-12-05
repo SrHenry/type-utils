@@ -5,7 +5,7 @@ import { getIterableObjectOrDefault } from '../helpers/getIterableObjectOrDefaul
 import { stringifyErrors } from './helpers/stringifyErrors.ts'
 
 export class ValidationErrors<
-    T extends ValidationError<any, any> = ValidationError<unknown, unknown>,
+    T extends ValidationError<unknown, unknown> = ValidationError<unknown, unknown>,
 > extends Error {
     readonly #generator: IterableIterator<T>
     readonly #errors: T[]
