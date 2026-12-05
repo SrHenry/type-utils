@@ -62,7 +62,7 @@ function pushNewErrorFactory<
 }
 
 function validate<T>(arg: unknown, schema: TypeGuard<T>): Result<T, ValidationErrors>
-function validate<T, Name extends string = string, Parent = any>(
+function validate<T, Name extends string = string, Parent = unknown>(
     arg: unknown,
     schema: TypeGuard<T>,
     options: ValidateOptionalArgs<Name, Parent>

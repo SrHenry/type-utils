@@ -9,7 +9,7 @@ export type ValidationArgs<
     Value,
     Schema,
     Name extends string = string,
-    Parent = any,
+    Parent = unknown,
     Context extends object | null = null,
 > = {
     value: Value
@@ -26,7 +26,7 @@ export class ValidationError<
     Value = unknown,
     Schema = unknown,
     Path extends string = string,
-    Parent = any,
+    Parent = unknown,
     Context extends object = any,
 > extends TypeGuardError<Value, TypeGuard<Schema>> {
     @NonEnumerableProperty()
