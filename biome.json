@@ -32,6 +32,7 @@
                 },
                 "noForEach": "off",
                 "noStaticOnlyClass": "off",
+                "noUnnecessaryTemplateExpression": "warn",
                 "useLiteralKeys": "off",
                 "noUselessTypeConstraint": "error",
                 "useOptionalChain": "error",
@@ -61,11 +62,9 @@
             },
             "nursery": {
                 "preset": "none",
-                "noUnnecessaryTemplateExpression": "warn",
                 "noUselessTypeConversion": "warn",
                 "useExhaustiveSwitchCases": "warn",
-                "useExplicitReturnType": "off",
-                "useReduceTypeParameter": "warn"
+                "useExplicitReturnType": "off"
             },
             "performance": {
                 "preset": "recommended",
@@ -98,6 +97,7 @@
                     "options": { "style": "auto" }
                 },
                 "useReadonlyClassProperties": "warn",
+                "useReduceTypeParameter": "warn",
                 "useShorthandFunctionType": "error",
                 "useThrowNewError": "warn",
                 "useThrowOnlyError": "warn",

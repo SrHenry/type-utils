@@ -73,7 +73,7 @@ function _fn<T extends {}>(tree?: ValidatorMap<T>): TypeGuard<T | Record<any, an
         type: 'object' as const,
         schema: guard,
         optional: false,
-        // biome-ignore lint/nursery/useReduceTypeParameter: type assertion needed for mapped type inference
+        // biome-ignore lint/style/useReduceTypeParameter: type assertion needed for mapped type inference
         tree: Object.entries(normalizedTree)
             .map(([k, v]) => ({ [k]: getStructMetadata(v) as V3.StructType }))
             .reduce(
