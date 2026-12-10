@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SrHenry/type-utils/master/assets/images/png/01-symbol-only-hi-res.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SrHenry/type-utils/master/assets/images/png/01-symbol-only-hi-res.png">
+    <img alt="Package Logo" src="https://raw.githubusercontent.com/SrHenry/type-utils/master/assets/images/png/01-symbol-only-hi-res.png" width="200">
+  </picture>
+</p>
+
 # Type Utils
 
 [npm]: https://npmjs.com/package/@srhenry/type-utils
